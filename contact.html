@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>联系 · 周鼎琨</title>
+  <meta name="description" content="联系周鼎琨：邮箱 a25697934@163.com、电话 183 0240 8816。期待聊聊 AI 产品的可能性。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='800' fill='%23DEDBC8' text-anchor='middle'%3E%E5%91%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/shared.css" />
+</head>
+<body>
+  <div class="noise-bg"></div>
+
+  <nav class="topnav" aria-label="主导航">
+    <a class="topnav-brand" href="index.html" aria-label="周鼎琨 首页">
+      <span class="topnav-brand-mark">周</span>
+      <span class="topnav-brand-text">周鼎琨</span>
+    </a>
+    <a class="topnav-link" href="index.html">首页</a>
+    <a class="topnav-link" href="work.html">作品集</a>
+    <a class="topnav-link" href="about.html">关于我</a>
+    <a class="topnav-link" href="contact.html">联系</a>
+  </nav>
+
+  <!-- 页头 -->
+  <header class="hero" style="min-height:auto;padding:160px 0 20px;">
+    <div class="hero-glow"></div>
+    <div class="wrap" data-parallax="text">
+      <span class="eyebrow reveal"><span class="eyebrow-dot"></span>GET IN TOUCH</span>
+      <h1 class="h1 reveal reveal-d1" style="margin-top:18px;font-size:clamp(34px,6vw,68px);">聊聊一个 <span class="serif" style="color:var(--cream-dim);">AI 产品</span><br />的可能性</h1>
+      <p class="hero-desc reveal reveal-d2" style="margin-top:18px;max-width:54ch;">无论是求职机会、产品合作，还是只想交流 AIGC / Agent 的落地经验——都欢迎直接找我。邮箱是最快的方式。</p>
+    </div>
+  </header>
+
+  <!-- 联系方式卡 -->
+  <section class="block-tight" style="padding-top:20px;">
+    <div class="wrap">
+      <div class="contact-grid">
+        <a class="card contact-card reveal" href="mailto:a25697934@163.com">
+          <span class="contact-label">EMAIL · 最快</span>
+          <span class="contact-val">a25697934@163.com</span>
+        </a>
+        <a class="card contact-card reveal reveal-d1" href="tel:+8618302408816">
+          <span class="contact-label">PHONE</span>
+          <span class="contact-val">183 0240 8816</span>
+        </a>
+        <a class="card contact-card reveal reveal-d2" href="resume.pdf" download>
+          <span class="contact-label">RESUME</span>
+          <span class="contact-val">下载我的简历 ↓</span>
+        </a>
+        <a class="card contact-card reveal reveal-d3" href="work.html">
+          <span class="contact-label">WORK</span>
+          <span class="contact-val">查看作品集 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 留言表单（前端占位，后续接邮件服务/表单后端） -->
+  <section class="block">
+    <div class="wrap-narrow">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>SAY HELLO</span>
+        <h2 class="h2" style="font-size:clamp(24px,3.4vw,40px);">或者，留个言</h2>
+      </div>
+      <form class="reveal reveal-d1" onsubmit="return handleContact(event)">
+        <div class="grid-2" style="gap:16px;margin-bottom:16px;">
+          <input class="input" type="text" name="name" placeholder="你的称呼" required aria-label="你的称呼" />
+          <input class="input" type="email" name="email" placeholder="回复邮箱" required aria-label="回复邮箱" />
+        </div>
+        <textarea class="input" name="message" rows="5" placeholder="想聊点什么？" required aria-label="留言内容" style="resize:vertical;margin-bottom:20px;"></textarea>
+        <button class="btn btn-primary" type="submit">发送<span class="btn-primary-arrow" aria-hidden="true">→</span></button>
+        <p id="contact-hint" style="margin-top:16px;font-size:13px;color:var(--gray-500);">提交后将通过你的邮件客户端发送到 a25697934@163.com。</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">ZHOU DINGKUN</div>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="work.html">作品集</a>
+      <a href="about.html">关于我</a>
+      <a href="mailto:a25697934@163.com">邮箱</a>
+    </div>
+    <div class="footer-copy">© 2026 周鼎琨 · AI 产品经理 · Built with care</div>
+  </footer>
+
+  <script>
+    // MVP 阶段：无后端，用 mailto 兜底把留言带到邮件客户端；后续可换 Formspree / 自建接口
+    function handleContact(e) {
+      e.preventDefault();
+      const f = e.target;
+      const subject = encodeURIComponent('网站留言 · 来自 ' + (f.name.value || '访客'));
+      const body = encodeURIComponent(f.message.value + '\n\n— ' + f.name.value + '（' + f.email.value + '）');
+      window.location.href = 'mailto:a25697934@163.com?subject=' + subject + '&body=' + body;
+      document.getElementById('contact-hint').textContent = '已为你打开邮件客户端，请确认后发送 ✓';
+      return false;
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/shared.js" defer></script>
+</body>
+</html>

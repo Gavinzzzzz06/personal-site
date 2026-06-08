@@ -1,0 +1,11 @@
+.DS_Store
+.claude/
+design-spec/
+# 内部策划/设计文档，不上线
+个人网站方案.md
+DESIGN.md
+# 简历源 PDF 文件（resume.pdf 是上线用的，单独保留）
+周鼎琨｜AI产品经理｜26年版.pdf
+# 图片源文件（保留压缩版 photo.jpg）
+assets/*.png
+个人照片*.png

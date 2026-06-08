@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>周鼎琨 · AI 产品经理</title>
+  <meta name="description" content="周鼎琨，AI 产品经理。让复杂的 AI 能力变成业务用得上的产品。从 0→1 规划到规模化落地，深耕 AIGC、Prompt/RAG/Agent 工程化。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='800' fill='%23DEDBC8' text-anchor='middle'%3E%E5%91%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/shared.css" />
+</head>
+<body>
+  <div class="noise-bg"></div>
+
+  <!-- 浮动胶囊导航 -->
+  <nav class="topnav" aria-label="主导航">
+    <a class="topnav-brand" href="index.html" aria-label="周鼎琨 首页">
+      <span class="topnav-brand-mark">周</span>
+      <span class="topnav-brand-text">周鼎琨</span>
+    </a>
+    <a class="topnav-link" href="index.html">首页</a>
+    <a class="topnav-link" href="work.html">作品集</a>
+    <a class="topnav-link" href="about.html">关于我</a>
+    <a class="topnav-link" href="contact.html">联系</a>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero hero--video">
+    <!-- 全屏视频背景（临时用参考素材，后续替换为自有/免费可商用视频） -->
+    <div class="hero-video-wrap" aria-hidden="true">
+      <video class="hero-video" autoplay loop muted playsinline preload="auto"
+             poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='9'%3E%3Crect width='16' height='9' fill='%23000'/%3E%3C/svg%3E">
+        <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260405_170732_8a9ccda6-5cff-4628-b164-059c500a2b41.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-video-noise"></div>
+      <div class="hero-video-scrim"></div>
+    </div>
+    <div class="hero-glow"></div>
+    <div class="wrap hero-stack" data-hero>
+      <!-- 左上：眉题 + 姓名 + 定位句 -->
+      <div class="hero-top" data-parallax="text">
+        <span class="eyebrow" data-hero-el><span class="eyebrow-dot"></span>AI PRODUCT MANAGER · 3 YEARS</span>
+        <h1 class="h1 hero-name">
+          <span class="hero-line"><span data-hero-line>周鼎琨</span></span>
+        </h1>
+        <p class="hero-sub" data-hero-el>让复杂的 AI 能力，变成业务用得上的产品。</p>
+      </div>
+      <!-- 左下：按钮 + 标签 -->
+      <div class="hero-bottom">
+        <div class="hero-cta" data-hero-el>
+          <a class="btn btn-primary" href="work.html">查看作品<span class="btn-primary-arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="resume.pdf" download>下载简历</a>
+        </div>
+        <div class="hero-tags" data-hero-el>
+          <span class="tag">产品规划</span>
+          <span class="tag">AI 解决方案</span>
+          <span class="tag">AIGC</span>
+          <span class="tag">Agent</span>
+          <span class="tag">RAG</span>
+          <span class="tag">Prompt Engineering</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 个人经历块 -->
+  <section class="block" id="about-block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="about-kicker">WORK EXPERIENCE</span>
+        <span class="eyebrow" style="margin-top:10px;"><span class="eyebrow-dot"></span>个人经历</span>
+      </div>
+      <div class="about-block reveal">
+        <!-- 左：个人形象 -->
+        <div class="about-photo hero-photo-wrap" data-hero-photo>
+          <img class="about-photo-img" src="assets/photo.jpg" alt="周鼎琨 个人照片"
+               onerror="this.closest('.about-photo').classList.add('is-empty')" />
+          <div class="hero-photo-ph" aria-hidden="true">
+            <span class="hero-photo-mono">周</span>
+            <span class="hero-photo-label">PHOTO · 待替换<br />assets/photo.jpg</span>
+          </div>
+        </div>
+        <!-- 右：自我介绍 + 字段 + 数字 + 标签 -->
+        <div class="about-info">
+          <span class="about-label">ABOUT ME</span>
+          <h2 class="about-hi">Hi, 我是 <span class="neon">周鼎琨</span>！</h2>
+          <p class="about-desc">3 年 AI 产品经理，视觉设计出身。我习惯从「用户真正信任什么」出发，把不可控的大模型能力，做成业务敢用、能交付的产品——用「先可用、再拟人」定义路径，用数据闭环验证效果。</p>
+
+          <div class="about-fields">
+            <div class="about-field">
+              <span class="about-field-k">当前身份</span>
+              <span class="about-field-v">AI 产品经理</span>
+            </div>
+            <div class="about-field">
+              <span class="about-field-k">专注方向</span>
+              <span class="about-field-v">AIGC / RAG / Agent</span>
+            </div>
+            <div class="about-field">
+              <span class="about-field-k">教育背景</span>
+              <span class="about-field-v">鲁迅美术学院 · 视觉传达</span>
+            </div>
+            <div class="about-field">
+              <span class="about-field-k">邮箱</span>
+              <span class="about-field-v"><a href="mailto:a25697934@163.com" class="cite">a25697934@163.com</a></span>
+            </div>
+          </div>
+
+          <div class="about-stats">
+            <div class="about-stat">
+              <div class="about-stat-num"><span data-count="3" data-suffix=" 年">3 年</span></div>
+              <div class="about-stat-cap">AI 产品经验</div>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-num"><span data-count="3" data-suffix=" 个">3 个</span></div>
+              <div class="about-stat-cap">0→1 产品落地</div>
+            </div>
+            <div class="about-stat">
+              <div class="about-stat-num"><span data-count="2000" data-suffix="+">2,000+</span></div>
+              <div class="about-stat-cap">平台服务用户</div>
+            </div>
+          </div>
+
+          <div class="about-now">
+            <span class="about-label">NOW BUILDING</span>
+            <div class="hero-tags" style="margin-top:14px;">
+              <span class="tag">医美客服 RAG</span>
+              <span class="tag">Agent 工作流</span>
+              <span class="tag">效果评测闭环</span>
+              <span class="tag">合规话术检测</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选作品 -->
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>SELECTED WORK</span>
+        <h2 class="h2">精选作品</h2>
+      </div>
+      <div class="grid-3">
+        <a class="card work-card reveal" href="work.html">
+          <div class="work-meta"><span class="work-period">2025.04 – 10</span></div>
+          <h3 class="h3">AI 辅助老师 · 数字人讲课</h3>
+          <p>为 K12 人效瓶颈打造，从 0→1 搭建数字人讲课产品，以「先可用、再拟人」定义迭代路径并推动全学科规模化落地。</p>
+          <div class="work-stats">
+            <div class="stat"><div class="stat-num">132%</div><div class="stat-label">续报率达成</div></div>
+            <div class="stat"><div class="stat-num">2-3天</div><div class="stat-label">口型迭代周期</div></div>
+          </div>
+          <span class="work-tag">数字人 · LLM · Agent</span>
+        </a>
+        <a class="card work-card reveal reveal-d1" href="work.html">
+          <div class="work-meta"><span class="work-period">2023.11 – 2026.04</span></div>
+          <h3 class="h3">Shimmer · AI 创意生产平台</h3>
+          <p>把模型能力封装成可理解、可复用、可验证的产品能力，构建「需求→检索→生成→评测→人工确认」创意生产链路。</p>
+          <div class="work-stats">
+            <div class="stat"><div class="stat-num">2,000+</div><div class="stat-label">内部用户</div></div>
+            <div class="stat"><div class="stat-num">80%+</div><div class="stat-label">生成成功率</div></div>
+          </div>
+          <span class="work-tag">AIGC · RAG · Tool/Skill</span>
+        </a>
+        <a class="card work-card reveal reveal-d2" href="work.html">
+          <div class="work-meta"><span class="work-period">2026.04 – 至今</span></div>
+          <h3 class="h3">医美智能客服 · RAG & Agent</h3>
+          <p>面向高信任、高风险的医美客服场景，搭建合规边界内的 RAG 知识库与 Agent 工作流：不编造价格、不杜撰医生、不越界判断。</p>
+          <div class="work-stats">
+            <div class="stat"><div class="stat-num">6 大</div><div class="stat-label">核心模块</div></div>
+            <div class="stat"><div class="stat-num">合规</div><div class="stat-label">风险话术检测</div></div>
+          </div>
+          <span class="work-tag">RAG · Agent · 合规</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专业领域 -->
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>WHAT I DO</span>
+        <h2 class="h2">我能做什么</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card skill-card reveal">
+          <span class="skill-num">01</span>
+          <h3 class="h3" style="margin-top:8px;">端到端 AI 产品落地</h3>
+          <p>从 0→1 规划、PoC 验证到规模化落地的全链路经验。主导 AI 辅助老师全链路建设，以「先可用、再拟人」定义迭代路径，用 A/B 测试验证业务效果。</p>
+        </div>
+        <div class="card skill-card reveal reveal-d1">
+          <span class="skill-num">02</span>
+          <h3 class="h3" style="margin-top:8px;">AIGC 产品化与场景转译</h3>
+          <p>熟悉 AIGC 产品建设链路，覆盖场景拆解、用户任务建模、模型能力转译、Prompt 策略、效果评测，把大模型能力转为稳定可复用的产品功能。</p>
+        </div>
+        <div class="card skill-card reveal reveal-d2">
+          <span class="skill-num">03</span>
+          <h3 class="h3" style="margin-top:8px;">Prompt / RAG / Agent 工程化</h3>
+          <p>具备 Prompt Engineering、RAG 知识库、Agent 工作流经验，能搭建「检索—生成—工具调用—评测—人工确认」任务链路，推动 AI 从演示走向可交付。</p>
+        </div>
+        <div class="card skill-card reveal reveal-d3">
+          <span class="skill-num">04</span>
+          <h3 class="h3" style="margin-top:8px;">AI 效果治理与闭环优化</h3>
+          <p>具备评测体系、Bad Case 归因、数据反馈与持续优化经验，围绕生成成功率、采纳率、返工率等指标建立模型与产品的迭代闭环。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部 CTA -->
+  <section class="cta-band">
+    <div class="wrap-narrow reveal">
+      <span class="eyebrow" style="justify-content:center;"><span class="eyebrow-dot"></span>GET IN TOUCH</span>
+      <h2 class="h2" style="margin-top:16px;">想聊聊一个 <span class="serif">AI 产品</span>的可能性？</h2>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="contact.html">联系我<span class="btn-primary-arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="resume.pdf" download>下载简历</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="footer-brand">ZHOU DINGKUN</div>
+    <div class="footer-links">
+      <a href="work.html">作品集</a>
+      <a href="about.html">关于我</a>
+      <a href="contact.html">联系</a>
+      <a href="mailto:a25697934@163.com">邮箱</a>
+    </div>
+    <div class="footer-copy">© 2026 周鼎琨 · AI 产品经理 · Built with care</div>
+  </footer>
+
+  <!-- L3 渐进增强（CDN，加载失败不影响内容与 L1/L2） -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="assets/shared.js" defer></script>
+</body>
+</html>
